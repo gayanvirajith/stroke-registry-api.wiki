@@ -1,0 +1,1 @@
+Here are the step by step instruction to install `Stroke Registry API`. Prior to these steps you should setup the environment as mention on [server requirement](https://github.com/gayanvirajith/stroke-registry-api/wiki/Requirements) page.
