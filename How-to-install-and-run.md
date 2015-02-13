@@ -28,3 +28,9 @@ Here are the step by step instruction to install `Stroke Registry API`. Prior to
 3. Open the {project root}/app/config/local/database.php and configure your `mysql` configuration here.
 
 4. Create `mysql` database as you configured in above step & then it is done. 
+
+## Up and run
+
+1. Try to locate your terminal into project root.
+2. Enter the command `php artisan serve` which is PHP's built-in web server to preview your app.
+3. Open the address [http://localhost:8000](http://localhost:8000) in your browser and you should see the system up and running.
