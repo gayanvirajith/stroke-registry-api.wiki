@@ -1,0 +1,5 @@
+- PHP 5.4 or newer
+- PHP Mcrypt extension installed
+- [Git](http://git-scm.com/)
+- [Composer](http://getcomposer.org/)
+- [Bower](http://bower.io/)
