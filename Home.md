@@ -1,3 +1,5 @@
+# National Stroke Register Api
+
 Welcome to the stroke-registry-api wiki!
 
 ## Summary
